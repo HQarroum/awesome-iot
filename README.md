@@ -152,6 +152,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
  - [AimDB](https://github.com/aimdb-dev/aimdb) - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud. Runs on `no_std` microcontrollers (Embassy) and Tokio, with MQTT, KNX and serial connectors.
 
 #### Libraries and Tools
+- [OceanRemote GPIO Pin Checker & Web Flasher](https://oceanremote.net/tools/gpio-pin-checker/) - Free no-login GPIO conflict checker covering 192 microcontroller boards and 400+ sensors/actuators, plus a Desktop/Android OTG WebUSB flasher and 245 wiring guides.
 
  - [aem-modbus-simulator](https://github.com/leaberg69/aem-modbus-simulator) - Open-source Python Modbus RTU/TCP slave simulator emulating the LRI AEM-60DC8 industrial DC monitor. Mirrors 147 holding registers, 8 DC channels, six baudrates (4,800-115,200). Useful for SCADA/PLC integration testing without physical hardware.
  - [ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) - Cross-platform Node.js CLI that reads BLE smart scales (23 brands), calculates body composition, and exports to Garmin Connect, MQTT, InfluxDB, Webhook, and Ntfy. Runs on Raspberry Pi, Linux, macOS, and Windows.
