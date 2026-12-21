@@ -181,6 +181,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
  - [ReductStore](https://github.com/reductstore/reductstore) - high-performance blob and time-series storage for industrial IoT, with edge deployment, selective replication, and efficient querying of multimodal data. 
  - [tdslite](https://github.com/tdslite/tdslite) - Send device data straight to Microsoft SQL Server: a header-only C++11 client that runs in 2 KB of RAM, with TLS (TDS 8.0 strict) and an ESPHome component.
 
+- [gpslint](https://github.com/dnoe/gpslint) - Zero-dependency Go CLI, library, and MCP server for offline decoding and linting of binary GPS tracker protocols (Teltonika, Queclink, Suntech, GT06, Coban, OsmAnd).
+
 #### Miscellaneous
 
  - [Amazon Dash](https://fresh.amazon.com/dash/) - Amazon Dash Button is a Wi-Fi connected device that reorders your favorite item with the press of a button.
