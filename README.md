@@ -175,6 +175,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
  - [MQTT Explorer](https://thomasnordquist.github.io/MQTT-Explorer/) - Tool to visualize your MQTT topics in a topic hierarchy, a MQTT swiss-army knife.
  - [MQTT X](https://mqttx.app/) - MQTT X is a cross-platform MQTT 5.0 client tool open sourced by EMQ, which supports macOS, Linux, and Windows.
 - [Mqttable](https://mqttable.com/) - Desktop MQTT workbench for traffic inspection, replay, load testing, fault injection, and PCAP analysis.
+- [TopicBench](https://github.com/unipsycho/topicbench) - TopicBench — free/OSS multi-broker MQTT monitor (Rust + egui).
  - [ops](https://ops.city/) - A free open source tool to build, run, and deploy Linux applications as unikernels.
  - [Pinscope](https://github.com/pinscope-dev/pinscope-esp) - ESP32 remote access: its own HTTPS address, live logs, metrics, decoded crash reports and OTA updates, in 9.4 KB of RAM. ESP-IDF, Arduino, PlatformIO.
  - [SmartObject](https://github.com/PeterEB/smartobject) - A Smart Object Class that helps you with creating IPSO Smart Objects in your JavaScript applications. See also: IPSO Alliance [Technical Archive](http://www.ipso-alliance.org/ipso-community/resources/technical-archive/).
