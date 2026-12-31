@@ -198,6 +198,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
  - [Freeboard](http://freeboard.io/) - A real-time interactive dashboard and visualization creator implementing an intuitive drag & drop interface.
  - [Nebula](http://nebula.readthedocs.io) -  A docker orchestrator designed to manage IoT devices.
  - [Gladys](https://gladysassistant.com) - Gladys is an open-source program that runs on the Raspberry Pi and integrates into the entire home network system.
+ - [Haven-io](https://github.com/sisram-fr/haven-io) - Open-source io-homecontrol gateway for ESP32 boards with an SX1276 868 MHz radio. Controls Somfy and Velux blinds, shutters and roof windows locally, from a web interface or from Home Assistant (MQTT discovery), with no cloud.
  - [Home Automation Cookbook](https://www.homeautomationcookbook.com/) - Free, tested smart home automation recipes with steps for Hubitat, SmartThings, Alexa, and Home Assistant.
  - [Home Twin](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home for Home Assistant: draw it over a photo of your plan or let AI read the photo; lights, doors, curtains, climate and sensors live in 3D. No Blender, no YAML.
  - [authBroker](https://github.com/authbroker/authbroker) - A Keycloak HTTP/MQTT/CoAP IoT Brokers Adapter like Aedes.
